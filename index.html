@@ -442,6 +442,18 @@ footer>span{margin-right:auto}footer [lang]{margin-left:6px}
   .task #mouse-art{width:21%}
 }
 
+#fun-facts{break-inside:avoid}
+nav a{white-space:nowrap}
+@media(min-width:681px) and (max-width:760px){
+  .header-inner{gap:12px}
+  nav{gap:10px}
+  .cv span{display:none}
+}
+@media(max-width:420px){
+  nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;height:auto}
+  nav a{justify-content:center;min-height:36px;font-size:1rem}
+  nav a[aria-current]:after{left:22%;right:22%}
+}
 </style>
 
 </head>
@@ -456,6 +468,7 @@ footer>span{margin-right:auto}footer [lang]{margin-left:6px}
       <a href="#collaborations">Training</a>
       <a href="#education">Education</a>
       <a href="#major">Major</a>
+      <a href="#fun-facts">Fun facts</a>
     </nav>
     <a class="cv" href="Hongyu_Tao_Research_CV.pdf" download="Hongyu_Tao_Research_CV.pdf" aria-label="Download CV as PDF">
        <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 1.8h7.6L16 6.3v12H4z"/><path d="M11.5 2v4.5H16M6.8 10.2h6.4M6.8 13.4h6.4"/></svg>CV <span>(PDF)</span>
@@ -767,6 +780,11 @@ footer>span{margin-right:auto}footer [lang]{margin-left:6px}
         </section>
       </div>
     </details>
+  </section>
+  <section class="short-section" id="fun-facts" aria-labelledby="fun-facts-heading">
+    <h2 id="fun-facts-heading">Fun facts about me</h2>
+    <h3>About my name</h3>
+    <p>I was born in Tsukuba, Japan. My official Japanese name is Yoshikazu (<span lang="ja">嘉和</span>). You might recognize it from my <a href="https://github.com/yoshikazu2024">GitHub username</a>.</p>
   </section>
 </main>
 <footer class="wrap"><span>Hongyu Tao <span lang="zh-CN">陶泓宇</span></span><a href="mailto:taohy24@mails.tsinghua.edu.cn">taohy24@mails.tsinghua.edu.cn</a><a href="#top">Back to top</a></footer>
